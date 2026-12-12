@@ -8,9 +8,6 @@ How the work is built: every number carries a source, tests are written down bef
 
 ## Selected work
 
-**[Grid × typhoon screening, Philippines](https://github.com/recurrentanalytics/Grid-Typhoon-PH)**
-Which transmission lines and buses fail under historical and simulated typhoon tracks, and how many people sit behind them. Python package plus one documented notebook.
-
 **[Anatomy of a Grid](https://recurrentanalytics.github.io/grid-atlas/)** · [code](https://github.com/recurrentanalytics/grid-atlas)
 An interactive atlas of how electricity grids work, from a light switch to PyPSA-Eur. The build fails on any sentence that states a number without a citation.
 
