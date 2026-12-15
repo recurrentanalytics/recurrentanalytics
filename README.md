@@ -26,7 +26,7 @@ LiveLines (storm-to-grid impact model), Living Lab, RackMate and Gebäudegrammat
 
 ## Also built
 
-[Cessna 172 atlas and flight academy](https://github.com/recurrentanalytics/cessna172-atlas-app) · [inline hockey game, dev site](https://recurrentanalytics.github.io/tauwetter-entwicklung/) · [Hockey Academy](https://github.com/recurrentanalytics/hockey-academy) · [sticker generator with print-ready PDF export](https://github.com/recurrentanalytics/antifa)
+[Cessna 172 atlas and flight academy](https://github.com/recurrentanalytics/cessna172-atlas-app) · [inline hockey game, dev site](https://recurrentanalytics.github.io/tauwetter-entwicklung/) · [Hockey Academy](https://github.com/recurrentanalytics/hockey-academy)
 
 ## Contact
 
